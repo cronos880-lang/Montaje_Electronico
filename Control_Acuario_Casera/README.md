@@ -1,5 +1,7 @@
 # Controlador de Acuario · versión casera (placa perforada 12 × 18 cm)
 
+> **EN PAUSA (02/12/2026).** El usuario ha optado por fabricar la revisión B en JLCPCB: 2 placas montadas por 116 €, frente a unos 85 € solo en componentes para esta versión. Se conserva como alternativa; R_INY y la modificación del regulador quedan sin definir.
+
 **Rama `acuario-placa-casera`, independiente de la revisión B (JLCPCB).** Revisión C1, preliminar. **No aprobada y no probada.** Montaje a mano sobre placa perforada de puntos (sourcing map, FR4 de una cara, paso 2,54 mm, agujeros de 1,0 mm) con módulos comerciales.
 
 ## Qué hace (igual que la revisión B; solo cambia la forma de montarlo)
