@@ -1,0 +1,18 @@
+ERC report (2026-12-02T09:27:13+0000, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol 'BC547' doesn't match copy in library 'Transistor_BJT'
+    ; warning
+    @(419.10 mm, 332.74 mm): Symbol Q2 [BC547]
+[lib_symbol_mismatch]: Symbol 'BC557' doesn't match copy in library 'Transistor_BJT'
+    ; warning
+    @(482.60 mm, 259.08 mm): Symbol Q4 [BC557]
+[lib_symbol_mismatch]: Symbol 'BC547' doesn't match copy in library 'Transistor_BJT'
+    ; warning
+    @(482.60 mm, 355.60 mm): Symbol Q3 [BC547]
+[lib_symbol_mismatch]: Symbol 'BC557' doesn't match copy in library 'Transistor_BJT'
+    ; warning
+    @(543.56 mm, 281.94 mm): Symbol Q5 [BC557]
+
+ ** ERC messages: 4  Errors 0  Warnings 4

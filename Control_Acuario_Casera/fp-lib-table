@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Casera")(type "KiCad")(uri "${KIPRJMOD}/Casera.pretty")(options "")(descr "Huellas propias"))
+)
