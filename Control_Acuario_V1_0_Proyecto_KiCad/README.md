@@ -1,6 +1,6 @@
 # Controlador de Acuario V1.0
 
-**Revisión B: esquema y PCB trazada, pendientes de aprobación y ensayos.** Abrir `Control_Acuario_V1_0.kicad_pro` con KiCad 9. El PDF permite revisar el circuito sin instalar KiCad. La revisión A está en el ZIP `Control_Acuario_V1_0_Revision_A.zip` y en el commit `4b8fed1`.
+**Revisión B: esquema y PCB trazada. Pedida por el usuario a JLCPCB el 02/12/2026 (2 placas montadas, 116 €). Pendiente de recepción y de pruebas de banco.** Abrir `Control_Acuario_V1_0.kicad_pro` con KiCad 9. El PDF permite revisar el circuito sin instalar KiCad. La revisión A está en el ZIP `Control_Acuario_V1_0_Revision_A.zip` y en el commit `4b8fed1`.
 
 ## Para revisar
 - [Esquema en PDF (rev. B)](Control_Acuario_V1_0_Esquema.pdf)
